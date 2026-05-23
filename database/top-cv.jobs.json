@@ -1,0 +1,353 @@
+[{
+  "_id": {
+    "$oid": "69353c3aad7a9e6ec583c687"
+  },
+  "companyId": {
+    "$oid": "693518cd4ce599b2069752c8"
+  },
+  "title": "Kỹ Thuật Viên FPT Telecom",
+  "category": {
+    "$oid": "693518314ce599b2069752a7"
+  },
+  "location": "48 Vạn Bảo, Phường Ngọc Hà",
+  "type": "full-time",
+  "salaryMin": 10000000,
+  "salaryMax": 25000000,
+  "salaryNegotiable": false,
+  "experience": "5",
+  "education": "",
+  "skills": [],
+  "description": "<p>• Hỗ trợ bộ phận Cyber Security, Sale trong các nhiệm vụ hàng ngày: nghiên cứu giải pháp, hỗ trợ kỹ thuật khách hành, POC/Triển khai dự án, phát hiện troubleshoot các sự cố về bảo mật.</p><p>• Thực hiện penetration testing (pentest) hợp pháp trên website, ứng dụng web và network (sử dụng công cụ như Nmap, Wireshark, Burp Suite).• Nghiên cứu và phân tích mã độc, khai thác lỗ hổng (exploits), web security theo OWASP, Email Security, Endpoint Security.• Tham gia điều tra sự cố an ninh mạng (incident response).• Hỗ trợ xây dựng giải pháp tích hợp hệ thống CNTT/Viễn thông, phân tích rủi ro mạng.</p><p>• Tham gia các chương trình đào tạo nội bộ và dự án thực tế.</p>",
+  "requirements": "<p>Nam tuổi từ 20-33, sức khỏe tốt.Tốt nghiệp từ sơ, trung cấp nghề trở lên với các chuyên ngành liên quan khối kỹ thuật: CNTT, ĐTVT, Điện-Điện tử,....Có kiến thức cơ bản về máy tính và mạng internet.Khả năng giao tiếp tốt, có smartphone và phương tiện đi lại (xe máy).</p>",
+  "benefits": "<p>Thu nhập: Cạnh tranh tùy theo năng lực, thu nhập chính thức thấp nhất từ 8 triệu/tháng, sau thời gian thử việc&nbsp;<strong>trung bình 12-20 triệu/tháng.</strong>Được đào tạo kỹ năng, chuyên môn bài bản từ CƠ BẢN đến NÂNG CAO, lộ trình phát triển thăng tiến rõ ràng.Thời gian thử việc có thể được rút ngắn, ký hợp đồng chính thức ngay sau 1 tháng đầu tiên nếu thực hiện tốt công việc.Khen thưởng: Lương tháng 13 và thưởng thi đua, thưởng top nhân viên xuất sắc của năm.Được đóng đầy đủ BHYT, BHXH, BHTN, công đoàn theo quy định pháp luật.Được hưởng các chương trình phúc lợi và hoạt động văn hóa nội bộ: Khám sức khỏe định kỳ, bảo hiểm sức khỏe TINcare, ưu đãi cước của FPT Telecom, nghỉ mát, teambuilding, thể thao....Môi trường làm việc thân thiện, chuyên nghiệp, năng động và lộ trình thăng tiến rõ ràng.</p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2025-12-31T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": true,
+  "boostExpiry": {
+    "$date": "2025-12-13T10:00:16.517Z"
+  },
+  "boostPackage": "69368bff6cf2eda15f7d70f3",
+  "createdAt": {
+    "$date": "2025-12-07T08:35:06.084Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:23:53.131Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a87bb7430aa565e5deca"
+  },
+  "companyId": {
+    "$oid": "693518cd4ce599b2069752c8"
+  },
+  "title": "Media Marketing Thiết Kế Đồ Họa - Ngành Rượu Vang & Đồ Uống Tại Hà Nội - Yêu Cầu 2,5 Năm Kinh Nghiệm",
+  "category": {
+    "$oid": "6937a6c0b7430aa565e5de3d"
+  },
+  "location": "Số 308C Trường Chinh, Phường Kim Liên",
+  "type": "full-time",
+  "salaryMin": 5000000,
+  "salaryMax": 10000000,
+  "salaryNegotiable": false,
+  "experience": "5",
+  "education": "",
+  "skills": [],
+  "description": "<p><strong>1 Thiết kế Đồ họa (Graphic design) (80%)</strong></p><p>Thiết kế các ấn phẩm truyền thông kỹ thuật số (social media post, banner ads, website/landing page element) và ấn phẩm in ấn theo yêu cầu của các chiến dịch marketing và bán hàng.</p><p>Đảm bảo tất cả các thiết kế tuân thủ nghiêm ngặt Brand Guideline của công ty về phong cách, màu sắc và bố cục.</p><p>Chủ động đề xuất ý tưởng thiết kế sáng tạo, phù hợp với xu hướng thị trường.</p><p><strong>2. Chụp hình &amp; Xử lý hình ảnh (15%)</strong></p><p>Trực tiếp lên ý tưởng, chuẩn bị và thực hiện việc chụp ảnh sản phẩm (product shot), dịch vụ hoặc các sự kiện nội bộ/bên ngoài của công ty.</p><p>Chịu trách nhiệm xử lý hậu kỳ (retouching, color correction, crop...) để đảm bảo hình ảnh đầu ra đạt chất lượng cao nhất cho mục đích sử dụng.</p><p>Quản lý, phân loại và lưu trữ kho dữ liệu hình ảnh (photo library) của công ty một cách khoa học.</p><p><strong>3. Phối hợp và Phát triển đội nhóm (5%):</strong></p><p>Làm việc chặt chẽ với đội Content để hiểu rõ mục tiêu và định hướng nội dung trước khi thực hiện thiết kế hoặc chụp ảnh.</p><p>Theo dõi và cập nhật các công cụ, phần mềm thiết kế và xu hướng nhiếp ảnh mới</p>",
+  "requirements": "<p>Tư duy thẩm mỹ tốt, sáng tạo, và nắm bắt nhanh các xu hướng hình ảnh.</p><p>Luôn cầu thị và mong muốn trong việc tạo ra các ấn phẩm media ấn tượng, thu hút.</p><p>Biết lắng nghe và không ngừng học hỏi.</p><p>Khả năng làm việc độc lập và làm việc nhóm hiệu quả, tinh thần trách nhiệm cao.</p><p>Chịu được áp lực công việc và đáp ứng các deadline gấp, đặc biệt là trong giai đoạn cao điểm của mùa vụ kinh doanh.</p><p>Sử dụng thành thạo các phần mềm thiết kế chuyên nghiệp như Adobe Photoshop, Illustrator, InDesign..., không ưu tiên sử dụng Canva hoặc các phần mềm tương tự</p><p>Có kinh nghiệm và hiểu biết về kỹ thuật chụp ảnh sản phẩm/sự kiện, ánh sáng, bố cục là một lợi thế lớn.</p><p>Có khả năng xử lý hậu kỳ hình ảnh chuyên nghiệp trên Adobe Photoshop/Lightroom hoặc các phần mềm chuyên nghiệp tương đương.</p><p>Có portfolio ấn tượng thể hiện rõ cả kỹ năng thiết kế và kỹ năng nhiếp ảnh.</p><p>Tối thiểu 2,5 năm kinh nghiệm làm việc ở vị trí Thiết kế Đồ họa hoặc vị trí tương đương. Nếu ứng viên có kết hợp vai trò Photographer trong quá trình hoạt động trước đây thì là một lợi thế vô cùng to lớn.</p><p>Tư duy thẩm mỹ tốt, sáng tạo, và nắm bắt nhanh các xu hướng hình ảnh.</p><p>Luôn cầu thị và mong muốn trong việc tạo ra các ấn phẩm media ấn tượng, thu hút.</p><p>Biết lắng nghe và không ngừng học hỏi.</p><p>Khả năng làm việc độc lập và làm việc nhóm hiệu quả, tinh thần trách nhiệm cao.</p><p>Chịu được áp lực công việc và đáp ứng các deadline gấp, đặc biệt là trong giai đoạn cao điểm của mùa vụ kinh doanh.</p>",
+  "benefits": "<p>Lương cứng: Thỏa thuận theo năng lực thực tế. Cao Minh cam kết sẽ đem tới cho bạn mức thu nhập đúng với năng lực và sự cống hiến của bạn.</p><p>Thưởng: Thưởng theo hiệu suất kinh doanh của công ty và các chính sách mềm khác (thưởng KPIs cá nhân, thưởng dự án), thưởng Tết.</p><p>Phụ cấp: Được cung cấp bữa ăn trưa tại công ty (do công ty có bộ phận bếp nấu ăn).</p><p>Chế độ Bảo hiểm xã hội, Bảo hiểm y tế, Bảo hiểm thất nghiệp đầy đủ theo quy định của Pháp luật.</p><p>Nghỉ phép năm, lễ Tết theo quy định.</p><p>Môi trường làm việc trẻ trung, năng động, cơ hội tham gia các khóa đào tạo nâng cao chuyên môn.</p><p>Thời gian thử việc</p><p>Thời gian thử việc: 01 tháng.</p><p>Mức lương thử việc: 85% lương cứng.</p><p><br></p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2025-12-31T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:41:31.928Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:48:00.350Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a8a8b7430aa565e5ded2"
+  },
+  "companyId": {
+    "$oid": "693518cd4ce599b2069752c8"
+  },
+  "title": "Thực Tập Sinh Network Security (Security/ Intern)",
+  "category": {
+    "$oid": "6937a6c0b7430aa565e5de3d"
+  },
+  "location": "Tầng 25, tòa B1, Roman plaza, Tố Hữu, Phường Đại Mỗ",
+  "type": "part-time",
+  "salaryMin": 10000000,
+  "salaryMax": 15000000,
+  "salaryNegotiable": false,
+  "experience": "1",
+  "education": "",
+  "skills": [],
+  "description": "<p>• Hỗ trợ bộ phận Cyber Security, Sale trong các nhiệm vụ hàng ngày: nghiên cứu giải pháp, hỗ trợ kỹ thuật khách hành, POC/Triển khai dự án, phát hiện troubleshoot các sự cố về bảo mật.</p><p>• Thực hiện penetration testing (pentest) hợp pháp trên website, ứng dụng web và network (sử dụng công cụ như Nmap, Wireshark, Burp Suite).</p><p>• Nghiên cứu và phân tích mã độc, khai thác lỗ hổng (exploits), web security theo OWASP, Email Security, Endpoint Security.</p><p>• Tham gia điều tra sự cố an ninh mạng (incident response).</p><p>• Hỗ trợ xây dựng giải pháp tích hợp hệ thống CNTT/Viễn thông, phân tích rủi ro mạng.</p><p>• Tham gia các chương trình đào tạo nội bộ và dự án thực tế.</p>",
+  "requirements": "<p>• Sinh viên năm cuối, chuyên ngành An toàn thông tin, Công nghệ thông tin, Điện tử viễn thông, Khoa học máy tính.</p><p>• Kiến thức cơ bản về network security: TCP/IP, firewalls, IDS/IPS, encryption.</p><p>• Có khả năng lập trình cơ bản (Python, Bash hoặc một ngôn ngữ tương tự)</p><p>• Ưu tiên: có chứng chỉ (CompTIA Security+, CEH, CCNA/CCNP); từng thực tập security.</p><p>• Kỹ năng mềm: Tư duy logic, làm việc nhóm, tiếng Anh đọc hiểu (tài liệu kỹ thuật).</p><p>• Không yêu cầu kinh nghiệm, nhưng cần đam mê lĩnh vực an ninh mạng.</p>",
+  "benefits": "<p>• Phụ cấp thực tập.</p><p>• Trải nghiệm thực tế quy trình làm việc tại bộ phận kinh doanh.</p><p>• Được mentoring trực tiếp từ team kinh doanh, hỗ trợ training kiến thức về sản phẩm, giải pháp từ Kỹ sư bảo mật chuyên nghiệp.</p><p>• Thư giới thiệu (Letter of Recommendation) khi hoàn thành tốt công việc.</p><p>• Làm việc trong môi trường trẻ trung, năng động, linh hoạt.</p><p>• Có cơ hội làm việc chính thức và phát triển nghề nghiệp tại công ty sau khi kết thúc thực tập.</p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2025-12-30T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:42:16.357Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:48:02.224Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a8d9b7430aa565e5deda"
+  },
+  "companyId": {
+    "$oid": "693518cd4ce599b2069752c8"
+  },
+  "title": "CVCC/CG Quản Trị Rủi Ro Công Nghệ Thông Tin (Digital Channel Risk Management Specialist) ",
+  "category": {
+    "$oid": "6937a6c0b7430aa565e5de3d"
+  },
+  "location": "Hội sở ABBANK, Phường Ô Chợ Dừa",
+  "type": "part-time",
+  "salaryMin": 10000000,
+  "salaryMax": 15000000,
+  "salaryNegotiable": false,
+  "experience": "1",
+  "education": "",
+  "skills": [],
+  "description": "<p>Tóm tắt : Chịu trách nhiệm nhận diện, đánh giá, kiểm soát và giám sát các rủi ro hoạt động phát sinh từ các hoạt động và sản phẩm số của Ngân hàng, bao gồm Internet Banking, Mobile Banking, eKYC, hệ thống thanh toán số, v.v.</p><p>- Đảm bảo các quy trình số hoạt động an toàn và hiệu quả, tuân thủ các chính sách nội bộ, quy định pháp luật và các thông lệ quản lý rủi ro tốt nhất.</p><p>Chi tiết :</p><p>1.1. Quản lý Rủi ro Hoạt động Kênh Kỹ thuật số</p><p>- Thực hiện Tự Đánh giá Rủi ro và Kiểm soát (RCSA) định kỳ và đột xuất để ứng phó với những thay đổi đáng kể trong các sản phẩm/ứng dụng kỹ thuật số.</p><p>- Phối hợp phát triển và cập nhật thường xuyên danh mục rủi ro chính cho từng sản phẩm/dịch vụ trên các kênh kỹ thuật số.</p><p>- Tham gia đánh giá rủi ro cho các quy trình tiếp nhận khách hàng kỹ thuật số, xác thực giao dịch, tích hợp với bên thứ ba (ngân hàng mở), v.v.</p><p>1.2. Kiểm soát và Giám sát</p><p>- Phát triển và giám sát hiệu quả của các biện pháp kiểm soát chính cho hoạt động kênh kỹ thuật số.</p><p>- Đưa ra cảnh báo sớm về các điểm yếu về quy trình hoặc kỹ thuật có thể dẫn đến rủi ro hoặc sự cố.</p><p>1.3. Quản lý Sự kiện và Sự cố Rủi ro</p><p>- Ghi nhận, phân tích và điều tra nguyên nhân gốc rễ của các sự cố liên quan đến các kênh kỹ thuật số.</p><p>- Phối hợp với các bên liên quan để xây dựng kế hoạch khắc phục, theo dõi tiến độ giải quyết và báo cáo theo yêu cầu.</p><p>- Duy trì và cập nhật cơ sở dữ liệu sự kiện rủi ro (cơ sở dữ liệu sự kiện tổn thất).</p><p>1.4. Quản lý Rủi ro trong Dự án và Sản phẩm Mới</p><p>- Tham gia đánh giá rủi ro cho các dự án công nghệ và triển khai các sản phẩm và dịch vụ kỹ thuật số mới.</p><p>- Xem xét các tài liệu thiết kế, sơ đồ quy trình nghiệp vụ và kiến ​​trúc hệ thống để đưa ra khuyến nghị từ góc độ kiểm soát rủi ro.</p><p>Hỗ trợ xây dựng tài liệu quy trình liên quan đến hoạt động ngân hàng số.</p><p>- Tham gia các buổi truyền thông nâng cao nhận thức rủi ro cho nhân viên.</p><p>- Thực hiện các nhiệm vụ khác theo phân công của ban quản lý.</p>",
+  "requirements": "<ul><li>Trình độ chuyên môn: Cử nhân Quản trị Rủi ro, Tài chính - Ngân hàng, Công nghệ Thông tin, Hệ thống Thông tin, Quản trị Kinh doanh hoặc lĩnh vực liên quan.</li><li>Kinh nghiệm: Tối thiểu 2 năm kinh nghiệm trong quản trị rủi ro hoạt động, kiểm soát nội bộ, kiểm toán nội bộ hoặc phát triển sản phẩm số.</li><li>Kỹ năng:</li><li>- Tư duy phân tích mạnh mẽ, lập luận logic và tư duy phản biện.</li><li>- Khả năng giải quyết vấn đề và ra quyết định.</li><li>- Kỹ năng giao tiếp và làm việc nhóm hiệu quả; khả năng hợp tác giữa các phòng ban.</li><li>- Kỹ năng giao tiếp tiếng Anh cơ bản.</li><li>- Hiểu biết sâu sắc về các quy định, chính sách, quy trình và hướng dẫn của chính phủ và ngành ngân hàng liên quan đến quản trị rủi ro.</li><li>- Kinh nghiệm xử lý sự cố và các tình huống bất ngờ trong hoạt động quản trị rủi ro.</li><li>- Khả năng lập kế hoạch và triển khai tốt; ưu tiên ứng viên có kinh nghiệm hoặc kiến ​​thức về các dự án phát triển ứng dụng ngân hàng số.</li></ul><p><br></p>",
+  "benefits": "<p>- Mức lương cạnh tranh theo năng lực.</p><p>- Cơ hội tham gia các dự án chuyển đổi số quy mô lớn.</p><p>- Được đào tạo và cập nhật kiến thức về công nghệ, an toàn thông tin và quản trị rủi ro.</p><p>- Môi trường làm việc chuyên nghiệp, năng động, nhiều cơ hội thăng tiến.</p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2026-01-04T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:43:05.190Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:48:03.751Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a906b7430aa565e5dee2"
+  },
+  "companyId": {
+    "$oid": "693518cd4ce599b2069752c8"
+  },
+  "title": "Từ 18 Tháng Kinh Nghiệm / Nhân Viên Kinh Doanh Phần Mềm Cogover CRM/ERP",
+  "category": {
+    "$oid": "6937a6c0b7430aa565e5de3d"
+  },
+  "location": "Tầng 5, Tòa nhà Lottery, Số 77 Trần Nhân Tôn, Phường An Đông",
+  "type": "part-time",
+  "salaryMin": 10000000,
+  "salaryMax": 15000000,
+  "salaryNegotiable": false,
+  "experience": "5",
+  "education": "",
+  "skills": [],
+  "description": "<ul><li>Tiếp nhận Lead đã được xác định tiềm năng từ đội ngũ SDR hoặc Marketing.</li><li>Tư vấn, trình bày giải pháp/sản phẩm phù hợp với nhu cầu khách hàng.</li><li>Thực hiện demo, báo giá, đàm phán và chốt hợp đồng.</li><li>Tạo và theo dõi cơ hội bán hàng (Opportunity) trong CRM.</li><li>Duy trì liên hệ với khách hàng trong suốt quá trình triển khai và hậu mãi.</li><li>Làm việc với các bộ phận liên quan (SDR, Customer Success, CS/CX, Product) để đảm bảo cam kết với khách hàng được thực hiện đúng tiến độ, khách hàng hài lòng sau bán hàng.</li><li>Tổng hợp và đề xuất phát triển các tính năng, nhu cầu mới của khách hàng phù hợp với hệ sinh thái giải pháp của Cogover.</li></ul><p><br></p>",
+  "requirements": "<ul><li>Tốt nghiệp Đại học trở lên.</li><li>Yêu thích công việc kinh doanh phần mềm.</li><li>Thích thử thách và trải nghiệm.</li><li>Ham học hỏi, khả năng thích ứng nhanh.</li><li>Tư duy logic và giải pháp tốt.</li><li>Giao tiếp tốt, tự tin.</li><li>Có kinh nghiệm&nbsp;ít nhất&nbsp;<strong>18 tháng&nbsp;</strong>kinh doanh&nbsp;B2B.</li></ul><p><br></p>",
+  "benefits": "<ul><li>Thu nhập từ&nbsp;<strong>15 triệu –&nbsp;60 triệu</strong>&nbsp;/ tháng.</li><li>Hoa hồng bán hàng.</li><li>Thưởng theo hiệu quả công việc (hoàn thành milestone, deadline, ...), thưởng năm, các dịp lễ tết.</li><li>Môi trường trẻ, năng động, sáng tạo, hỗ trợ tối đa sự phát triển và công việc của nhân viên.</li><li>Được đào tạo để thường xuyên nâng cao nghiệp vụ. Cơ hội được học hỏi, làm việc với công nghệ mới.</li><li>Làm việc trong một môi trường chuyên nghiệp với các đối tác nước ngoài.</li><li>Đóng bảo hiểm và các chế độ khác theo Luật lao động; khám sức khoẻ định kỳ hàng năm.</li><li>Tham gia các câu lạc bộ thể thao: bóng đá, chạy bộ,…</li><li>Tham dự các buổi đi chơi, dã ngoại, nghỉ mát,…</li></ul><p><br></p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2026-05-05T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:43:50.322Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:48:05.157Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a943b7430aa565e5deea"
+  },
+  "companyId": {
+    "$oid": "693518cd4ce599b2069752c8"
+  },
+  "title": "Nhân Viên Kinh Doanh - Thu Nhập 15-20 Triệu/Tháng (Khách Hàng Có Sẵn)",
+  "category": {
+    "$oid": "6937a6c0b7430aa565e5de3d"
+  },
+  "location": "Toà Nhà MISA, Đường Tô Ký, Tân Chánh Hiệp, Quận 12, Thành phố Hồ Chí Minh",
+  "type": "part-time",
+  "salaryMin": 20000000,
+  "salaryMax": 25000000,
+  "salaryNegotiable": false,
+  "experience": "5",
+  "education": "",
+  "skills": [],
+  "description": "<p><strong>Công việc của Nhân viên kinh doanh (Cross Selling) - Kế toán/Hóa đơn điện tử/Chữ ký số MISA sẽ làm gì?</strong></p><ul><li>Tìm kiếm các cơ hội kinh doanh dựa trên tệp khách hàng có sẵn công ty cung cấp, xây dựng networking với khách hàng cũ, Mạng xã hội, Website, các kênh Affiliate, Hội thảo,...</li><li>Tiếp cận và tìm hiểu nhu cầu của khách hàng tiềm năng thông qua điện thoại, email, zalo...</li><li>Demo online/trực tiếp và tư vấn giải pháp phù hợp cho khách hàng</li><li>Báo giá, đàm phán và thống nhất phương án triển khai với khách hàng</li><li>Đối tượng khách hàng: Giám đốc, Trưởng phòng kế toán,... tại doanh nghiệp quy mô Nhỏ</li></ul><p><br></p>",
+  "requirements": "<p><strong>1. Thu nhập cạnh tranh xứng đáng theo năng lực bao gồm:&nbsp;</strong></p><ul><li>Lương cứng khởi điểm từ 7.000.000 - 9.000.000 VND/ tháng + thưởng doanh số. Thu nhập bình quân 15.000.000 - 20.000.000 VND/tháng</li></ul><p><strong>2. Chính sách tăng lương và thưởng rõ ràng</strong></p><ul><li>Review lương cứng 4 lần/năm, tăng theo kết quả làm việc.</li><li>Thưởng nóng cho nhân viên xuất sắc theo từng chiến dịch, tháng, 6 tháng, và năm.</li></ul><p><strong>3. Lộ trình phát triển rõ ràng:&nbsp;</strong>Cơ hội thăng tiến lên các vị trí quản lý hoặc chuyên gia chỉ sau 6 tháng - 1 năm.</p><p><strong>4. Hỗ trợ công cụ làm việc:</strong></p><ul><li>Sử dụng phần mềm CRM, Chữ ký số cá nhân, AI Marketing, GPT... giúp tăng năng suất và hiệu quả làm việc.</li><li>Được cung cấp đầy đủ trang thiết bị: máy tính, thẻ, sim điện thoại.</li></ul><p><br></p>",
+  "benefits": "<p><strong>1. Thu nhập cạnh tranh xứng đáng theo năng lực bao gồm:&nbsp;</strong></p><ul><li>Lương cứng khởi điểm từ 7.000.000 - 9.000.000 VND/ tháng + thưởng doanh số. Thu nhập bình quân 15.000.000 - 20.000.000 VND/tháng</li></ul><p><strong>2. Chính sách tăng lương và thưởng rõ ràng</strong></p><ul><li>Review lương cứng 4 lần/năm, tăng theo kết quả làm việc.</li><li>Thưởng nóng cho nhân viên xuất sắc theo từng chiến dịch, tháng, 6 tháng, và năm.</li></ul><p><strong>3. Lộ trình phát triển rõ ràng:&nbsp;</strong>Cơ hội thăng tiến lên các vị trí quản lý hoặc chuyên gia chỉ sau 6 tháng - 1 năm.</p><p><strong>4. Hỗ trợ công cụ làm việc:</strong></p><ul><li>Sử dụng phần mềm CRM, Chữ ký số cá nhân, AI Marketing, GPT... giúp tăng năng suất và hiệu quả làm việc.</li><li>Được cung cấp đầy đủ trang thiết bị: máy tính, thẻ, sim điện thoại.</li></ul><p><br></p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2027-05-05T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:44:51.785Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:48:06.500Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a986b7430aa565e5df0c"
+  },
+  "companyId": {
+    "$oid": "693518cd4ce599b2069752c8"
+  },
+  "title": "Chuyên Viên DevOps Engineer, 5 Năm Kinh Nghiệm, Thu Nhập 20-30 Triệu, Tại Hà Nội",
+  "category": {
+    "$oid": "6937a6c0b7430aa565e5de3d"
+  },
+  "location": "Phường Thanh Xuân",
+  "type": "full-time",
+  "salaryMin": 5000000,
+  "salaryMax": 10000000,
+  "salaryNegotiable": false,
+  "experience": "5",
+  "education": "",
+  "skills": [],
+  "description": "<ul><li>Vận hành, duy trì và tối ưu các cluster&nbsp;K8s (trên openstack)</li><li>Thiết lập, quản lý và giám sát CI/CD pipeline</li><li>Quản lý dịch vụ backend portal (viết bằng Python): tiếp nhận source code, fix bug, deploy, tối ưu vận hành...</li><li>Thiết lập Helm Charts, quản lý các values, triển khai các ứng dụng multi-tenancy</li><li>Thiết lập và vận hành hệ thống giám sát: Prometheus, Grafana, AlertManager, Logging (Loki, ELK...)</li><li>Quản lý storage: PVC/PV, StorageClass, mở rộng, snapshot...</li><li>Thiết lập và quản lý secrets (Vault, ExternalSecrets, ...)</li><li>Hỗ trợ khách hàng sử dụng cluster: hướng dẫn, xử lý sự cố, giải thích về kiến trúc, các best practices...</li><li>Thực hiện backup/restore dữ liệu: database (Postgres, MySQL), persistent volume...</li><li>Security: scan image container, apply security policy (network policy, RBAC), quản lý truy cập</li><li>Viết kịch bản tự động (bash, python) hỗ trợ vận hành hạ tầng (scale, upgrade, provision...)</li><li>Tài liệu hóa quy trình DevOps và vận hành (runbook, hướng dẫn khách hàng...)</li></ul><p><br></p>",
+  "requirements": "<p><strong>1. Tiêu chuẩn chuyên môn</strong></p><p><strong>a. Nền tảng hệ thống &amp; mạng</strong></p><ul><li>Hiểu vững&nbsp;<strong>Linux</strong>&nbsp;(Ubuntu/CentOS/Alma...):</li><li class=\"ql-indent-1\">quản lý process, service, log, quyền, cron, systemd</li><li class=\"ql-indent-1\">xử lý sự cố CPU/RAM/disk, I/O, load average</li><li class=\"ql-indent-1\">Scripting (bash/python)</li><li>Nắm cơ bản&nbsp;<strong>network</strong>: TCP/IP, DNS, HTTP/HTTPS, reverse proxy, LB, firewall (iptables/security group...).</li></ul><p><strong>b. Docker &amp; Container</strong></p><ul><li>Biết&nbsp;<strong>Docker</strong>:</li><li class=\"ql-indent-1\">viết &amp; tối ưu Dockerfile</li><li class=\"ql-indent-1\">build/push image lên registry (Docker Hub / Harbor / ECR / GitLab Registry...)</li><li class=\"ql-indent-1\">best practice: giảm kích thước image, multi-stage build, bảo mật.</li></ul><p><strong>c. Kubernetes (bắt buộc)</strong></p><ul><li>Có kiến thức và kinh nghiệm tốt với:</li><li>Biết deploy ứng dụng lên K8s bằng:</li><li>Kinh nghiệm:</li><li>Pod, Deployment, StatefulSet, DaemonSet</li><li>Service, Ingress, ConfigMap, Secret</li><li>Namespace, RBAC, ResourceQuota, HPA.</li><li>Quản lý storage: PVC/PV, storageClass, volume extend</li><li>Hiểu cách hoạt động của OpenStack (Nova, Cinder, Networking); Ưu tiên nếu đã làm việc với Magnum hoặc OpenStack COE</li><li><strong>YAML thuần</strong>&nbsp;<em>hoặc</em>&nbsp;<strong>Helm</strong>&nbsp;(ưu tiên Helm/ArgoCD/Kustomize).</li><li>scale up/down, rolling update, rollback</li><li>debug pod (kubectl logs, describe, exec...)</li><li>xử lý sự cố common: CrashLoopBackOff, ImagePullBackOff, OOMKilled...</li></ul><p><strong>d. CI/CD &amp; Git</strong></p><ul><li>Biết dùng&nbsp;<strong>Git</strong>&nbsp;thành thạo (branching, MR/PR, code review).</li><li>Đã từng setup/maintain CI/CD với một trong các tool:</li><li>Tiêu chí:</li><li>GitLab CI, GitHub Actions, Jenkins, ArgoCD, Drone...</li><li>Tự động build, test, scan, build image, deploy lên K8s.</li><li>Biết rollback nhanh khi pipeline fail.</li></ul><p><strong>e. Monitoring – Logging – Alert</strong></p><ul><li>Có kinh nghiệm với&nbsp;<strong>một stack giám sát</strong>:</li><li>Biết:</li><li>Prometheus + Grafana / ELK / Loki / Zabbix / Datadog...</li><li>đặt metrics, alert cơ bản (CPU, RAM, error rate, latency, disk, pod restart...)</li><li>đọc log, trace để điều tra sự cố.</li></ul><p><strong>f. Cloud / Hạ tầng</strong></p><ul><li>Ít nhất biết một trong:</li><li>Hiểu các khái niệm:</li><li><strong>Cloud public</strong>: AWS / GCP / Azure (EC2, VPC, Load Balancer, RDS...)</li><li>hoặc&nbsp;<strong>Private Cloud / Bare metal</strong>: OpenStack, Proxmox, VMWARE, on-prem.</li><li>VPC, subnet, SG, load balancer, object storage, block storage...</li><li>backup &amp; restore, snapshot, HA, DR (Disaster Recovery) là gì.</li></ul><p><strong>g. Bảo mật</strong></p><ul><li>Nắm các nguyên tắc cơ bản:</li><li>Nếu tốt: hiểu thêm về NetworkPolicy, Service Mesh (Istio/Linkerd) là plus.</li><li>bảo mật secret, credential</li><li>least privilege (RBAC)</li><li>hardening OS &amp; container, image scanning.</li></ul><p><strong>h. Python develop:</strong></p><ul><li>Đọc hiểu code Python (FastAPI/Flask/Django,,,)</li><li>Biết viết API, fix bug, xử lý những logic cơ bản.</li><li>Viết unit test cơ bản</li><li>Packaging: Poetry/pipenv/venv</li></ul><p><strong>Cấp độ từ&nbsp;Middle DevOps K8s trở lên</strong></p><ul><li>2–4 năm kinh nghiệm DevOps/SRE.</li><li>Triển khai &amp; vận hành ít nhất 1 hệ thống K8s thật (prod hoặc staging) với nhiều service.</li><li>Biết tự thiết kế pipeline CI/CD → K8s, setup monitoring, logging.</li></ul><p><strong>2. Tiêu chuẩn thái độ, tư duy, tố chất</strong></p><ul><li><strong>Tư duy SRE/DevOps</strong>:</li><li><strong>Chủ động &amp; chịu áp lực</strong>:</li><li><strong>Tinh thần học hỏi</strong>:</li><li><strong>Giao tiếp &amp; phối hợp</strong>:</li><li><strong>Ưu tiên đặc biệt:&nbsp;</strong></li><li>ưu tiên&nbsp;<strong>tự động hóa</strong>&nbsp;thay vì làm tay</li><li>coi “system reliability &amp; uptime” là KPI chính.</li><li>sẵn sàng xử lý sự cố hệ thống (on-call)</li><li>không “đổ lỗi” mà tìm nguyên nhân gốc (Root Cause Analysis).</li><li>K8s &amp; DevOps thay đổi rất nhanh → cần cập nhật công nghệ liên tục.</li><li>làm việc được với developer, QA, khách hàng kỹ thuật.</li><li>trình bày vấn đề rõ ràng, dễ hiểu (cả cho người không quá kỹ thuật).</li><li>Thông thạo lập trình Python</li></ul><p><strong>Hồ sơ bao gồm:</strong>&nbsp;</p><p>- CV mô tả quá trình học tập, làm việc và kỹ năng có được&nbsp;</p><p>- Sơ yếu lý lịch + ảnh chân dung (bắt buộc)</p><p><strong>Ghi chú:&nbsp;</strong>Gdata sẽ hẹn phỏng vấn khi có thông tin đầy đủ</p><p>&nbsp;</p>",
+  "benefits": "<ul><li><strong>Dải lương cứng: từ 20 – 30 triệu/ tháng</strong></li><li><strong>Thưởng tháng lương thứ 13 +</strong></li><li>Đóng BHXH theo quy định, khám SK định kỳ, thưởng lễ tết, nghỉ mát, chế độ khác</li></ul><p><br></p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2026-02-02T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:45:58.626Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:48:08.321Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937ab2bb7430aa565e5e776"
+  },
+  "companyId": {
+    "$oid": "6937aadfb7430aa565e5e706"
+  },
+  "title": "Manual Testers",
+  "category": {
+    "$oid": "6937a6ceb7430aa565e5de40"
+  },
+  "location": "98A Nguy Nhu Kon Tum, Thanh Xuân, Phường Thanh Xuân",
+  "type": "internship",
+  "salaryMin": 10000000,
+  "salaryMax": 15000000,
+  "salaryNegotiable": false,
+  "experience": "0",
+  "education": "",
+  "skills": [],
+  "description": "<ul><li>Work with customer or partner for defining the testing framework and test plan.</li><li>Develop the test script following the requirement specification.</li><li>Work in an agile, highly collaborative environment.</li></ul><p><br></p>",
+  "requirements": "<ul><li>At least 2+ years of experience in testing</li><li>Has experience in designing test case, defect analysis, preparing test report.</li><li>Has experience in handling solutions, high responsibility</li><li>Ability to read and chat in English</li></ul><p><br></p>",
+  "benefits": "<ul><li>Salary: upto 20M/month</li><li>Salary package: 13 months of income per year</li><li>OT compensation: up to 400%</li><li>Free account on Udemy</li><li>Bonus Bao Viet insurance when becoming an official employee</li><li>Bonus on birthday, New Year’s Eve, 30/4&amp;1/5, 2/9: 500.000VND</li><li>Child benefit: 500.000 VND per month (from the age of 7 to 24 months old)</li><li>Shopping or travel voucher 5.000.000VND for official employees who have been working for more than a year and obtain excellent performance review</li><li>Annual teambuilding: summer trip, many indoor and outdoor activities such as yoga club, soccer club, swimming club,...</li><li>Professional and dynamic working environment</li><li>Full insurance package which is compliant with Labor law</li><li>12 annual leaves per year</li><li>Working time: 08:30 AM – 12:00 PM , 01:30 PM – 06:00 PM, from Monday to Friday.</li></ul><p><br></p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2025-02-05T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:52:59.488Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:53:50.726Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937ab58b7430aa565e5e77e"
+  },
+  "companyId": {
+    "$oid": "6937aadfb7430aa565e5e706"
+  },
+  "title": "Thực Tập Sinh Công Nghệ Thông Tin (Có Lương + Mộc)",
+  "category": {
+    "$oid": "693518404ce599b2069752aa"
+  },
+  "location": "Tòa nhà Saigon ICT, Lô 46, Công viên phần mềm Quang Trung, Phường Trung Mỹ Tây",
+  "type": "part-time",
+  "salaryMin": 10000000,
+  "salaryMax": 15000000,
+  "salaryNegotiable": false,
+  "experience": "1",
+  "education": "",
+  "skills": [],
+  "description": "<ul><li>Tiếp nhận thông tin khách hàng</li><li>Tư vấn triển khai phần mềm Website cho khách hàng</li><li>Tư vấn tính năng/ giá cả/ giao diện/ mẫu mã, lên ý tưởng web/ phần mềm</li><li>Demo giao diện, test web, đặc tả lập trình.</li><li>Bàn giao web, hướng dẫn sử dụng web.</li><li>Quản trị trang web, chăm sóc web, gia hạn/ nâng cấp web.</li><li>Thực hiên các công viêc khác theo yêu cầu.</li><li>Hỗ trợ tối ưu hóa website cho công cụ tìm kiếm, cải thiện thứ hạng và khả năng tìm thấy trên Google.</li></ul><p><br></p>",
+  "requirements": "<ul><li>Không ngại giao tiếp</li><li>Kỹ năng giải quyết vấn đề và làm việc theo nhóm.</li><li>Có khả năng làm việc độc lập, chủ động, trách nhiệm, nhiệt tình trong công việc, trung thực, chăm chỉ.</li><li>Có khả năng học hỏi&nbsp;</li><li>Ưu tiên ứng viên có định hướng gắn bó lâu dài.</li></ul><p><br></p>",
+  "benefits": "<ul><li><strong>Hỗ trợ mộc dấu, tài liệu sau 2 tháng làm việc</strong></li><li>Môi trường làm việc thân thiện, trẻ trung, năng động.</li><li>Tham gia các dự án lớn, có cơ hội phát triển bản thân.</li><li>Được hưởng các chế độ , phúc lợi theo quy định.</li><li>Được hỗ trợ, đào tạo kỹ năng công việc.</li><li>Tham gia các hoạt động tập thể, du lịch, team-building...</li></ul><p><br></p>",
+  "status": "active",
+  "deadline": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  },
+  "views": 0,
+  "applicants": 0,
+  "isBoosted": false,
+  "boostExpiry": null,
+  "boostPackage": null,
+  "createdAt": {
+    "$date": "2025-12-09T04:53:44.668Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:53:52.109Z"
+  },
+  "__v": 0
+}]

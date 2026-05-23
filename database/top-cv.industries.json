@@ -1,0 +1,266 @@
+[{
+  "_id": {
+    "$oid": "693518314ce599b2069752a7"
+  },
+  "name": "Kinh doanh/Bán hàng",
+  "image": "1765087281886.webp",
+  "createdAt": {
+    "$date": "2025-12-07T06:01:21.889Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-07T06:01:21.889Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693518404ce599b2069752aa"
+  },
+  "name": "Marketing/PR/Quảng cáo",
+  "image": "1765087296992.webp",
+  "createdAt": {
+    "$date": "2025-12-07T06:01:36.993Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-07T06:01:36.993Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6935184e4ce599b2069752ad"
+  },
+  "name": "Chăm sóc khách hàng",
+  "image": "1765087310833.webp",
+  "createdAt": {
+    "$date": "2025-12-07T06:01:50.834Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-07T06:01:50.834Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a6afb7430aa565e5de3a"
+  },
+  "name": "Nhân sự/Hành chính/Pháp chế",
+  "image": "1765254831464.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:33:51.466Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:33:51.466Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a6c0b7430aa565e5de3d"
+  },
+  "name": "Công nghệ Thông tin",
+  "image": "1765254848459.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:34:08.461Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:34:08.461Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a6ceb7430aa565e5de40"
+  },
+  "name": "Tài chính/Ngân hàng/Bảo hiểm",
+  "image": "1765254862583.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:34:22.585Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:34:22.585Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a6dcb7430aa565e5de43"
+  },
+  "name": "Bất động sản",
+  "image": "1765254876118.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:34:36.119Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:34:36.119Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a6eab7430aa565e5de46"
+  },
+  "name": "Kế toán/Kiểm toán/Thuế",
+  "image": "1765254890240.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:34:50.241Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:34:50.241Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a6fdb7430aa565e5de49"
+  },
+  "name": "Sản xuất",
+  "image": "1765254909541.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:35:09.542Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:35:09.542Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a70db7430aa565e5de4c"
+  },
+  "name": "Giáo dục/Đào tạo",
+  "image": "1765254925579.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:35:25.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:35:25.580Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a71bb7430aa565e5de4f"
+  },
+  "name": "Bán lẻ/Dịch vụ đời sống",
+  "image": "1765254939926.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:35:39.927Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:35:39.927Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a73bb7430aa565e5de52"
+  },
+  "name": "Phim và truyền hình/Báo chí/Xuất bản",
+  "image": "1765254971045.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:36:11.046Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:36:11.046Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a74bb7430aa565e5de55"
+  },
+  "name": "Điện/Điện tử/Viễn thông",
+  "image": "1765254987832.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:36:27.834Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:36:27.834Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a759b7430aa565e5de58"
+  },
+  "name": "Logistics/Thu mua/Kho/Vận tải",
+  "image": "1765255001555.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:36:41.556Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:36:41.556Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a769b7430aa565e5de5b"
+  },
+  "name": "Tư vấn chuyên môn",
+  "image": "1765255017460.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:36:57.461Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:36:57.461Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a778b7430aa565e5de5e"
+  },
+  "name": "Dược/Y tế/Sức khoẻ/Công nghệ sinh học",
+  "image": "1765255032005.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:37:12.006Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:37:12.006Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a788b7430aa565e5de61"
+  },
+  "name": "Thiết kế",
+  "image": "1765255048685.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:37:28.686Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:37:28.686Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a795b7430aa565e5de64"
+  },
+  "name": "Nhà hàng/Khách sạn/Du lịch",
+  "image": "1765255061643.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:37:41.645Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:37:41.645Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937a7a6b7430aa565e5de67"
+  },
+  "name": "Năng lượng/Môi trường/Nông nghiệp",
+  "image": "1765255078790.webp",
+  "createdAt": {
+    "$date": "2025-12-09T04:37:58.791Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:37:58.791Z"
+  },
+  "__v": 0
+}]

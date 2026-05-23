@@ -1,0 +1,90 @@
+[{
+  "_id": {
+    "$oid": "693517894ce599b20697525e"
+  },
+  "fullName": "Trần Luân",
+  "email": "user@gmail.com",
+  "password": "$2b$10$xgQ0C0M9c4VJUDvXgg4E6O61tlrNqeCeHtrAkgM9sc845VxNZrDsS",
+  "address": "",
+  "phone": "",
+  "birthDay": null,
+  "typeLogin": "email",
+  "avatar": "",
+  "gender": "other",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-07T05:58:33.630Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-08T16:56:19.289Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693517bb4ce599b20697526e"
+  },
+  "fullName": "Trần Luân 2",
+  "email": "company@gmail.com",
+  "password": "$2b$10$H/5QCxTJxsonJQ3UumdkKefZgDeRXHiVXhda.fTE2Pkm/2M73MZ.S",
+  "address": "",
+  "phone": "",
+  "birthDay": null,
+  "typeLogin": "email",
+  "avatar": "",
+  "gender": "other",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-07T05:59:23.479Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:50:15.383Z"
+  },
+  "__v": 0,
+  "balance": 15500000
+},
+{
+  "_id": {
+    "$oid": "693517ca4ce599b20697527c"
+  },
+  "fullName": "Trần Luân 3",
+  "email": "admin@gmail.com",
+  "password": "$2b$10$EKRCCeCtyqtkcZt0Bwu9GuE2yz57yImm6QADAiWOSU2KDTX6Oa/IC",
+  "address": "",
+  "phone": "",
+  "birthDay": null,
+  "typeLogin": "email",
+  "avatar": "",
+  "gender": "other",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-12-07T05:59:38.260Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:53:47.356Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6937aa3ab7430aa565e5e61f"
+  },
+  "fullName": "CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CÔNG NGHỆ CHÂN TRỜI",
+  "email": "company2@gmail.com",
+  "password": "$2b$10$k.2LqVln1K3GgZ6mplhwdu4gBRYBx.5q04t34R41qCfURHcmR6Rr.",
+  "address": "",
+  "phone": "",
+  "birthDay": null,
+  "typeLogin": "email",
+  "avatar": "",
+  "gender": "other",
+  "role": "user",
+  "balance": 0,
+  "createdAt": {
+    "$date": "2025-12-09T04:48:58.925Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-09T04:54:14.517Z"
+  },
+  "__v": 0
+}]
